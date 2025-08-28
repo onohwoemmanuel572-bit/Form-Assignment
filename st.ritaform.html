@@ -1,0 +1,162 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" name="viewport" content="width=device-width, initial-scale=1.0">
+<title>st rita church form</title>
+<link rel="icon" type="image/x-icon" href="images/st.rita.jpg">
+<style>
+* {box-sizing: border-box}
+
+body {
+     background-image:url("images/st.rita.jpg"),url("images/archdiocese logo.jpg");
+     background-position:left top,right top;
+     background-repeat:no-repeat;
+     background-attachment:scroll;
+     background-size:100px 100px,100px 100px
+} 
+</style>
+</head>
+<body>
+<header>
+
+<h5 style="text-align:center">Catholic Archdocese Of Abuja</h5>
+<h1 style="text-align:center"><b>ST. RITA CATHOLIC CHURCH</b></h1>
+<h2 style="text-align:center"><b>BRICK-CITY, ESTATE, KUBWA-ABUJA</b></h2>
+<h4 style="text-align:center">P.O.BOX 286, Garki-Abuja, FCT.</h4>
+<h4 style="text-align:center">E-mail:stritabrickcitykubwa@gmail.com</h4>
+<h2 style="text-align:center"><b>PARISH MEMBRERSHIP FORM <hr/></b></h2>
+<form>
+<label for="search">search</label>
+<input type="search" id="search" name="search">
+ <input type="submit" value="Submit">
+</form>
+</header>
+<section>
+<h3><b>Fill the form below.If specific field does not apply to you, leave blank</b></h3>
+<form action="" target="_blank" novalidate method="post" autocomplete="on" name="st. rita form" rel=""> 
+<!--the action attribute points to the web server that will process the information submitted,
+    the rel refernces the relationship the form in this case might have with another file, 
+the value could be external, help,or license relationship, size is to specify the values that are visible
+ -->
+
+<fieldset>
+<legend>Personal Information</legend>
+<label for="title"> Title:</label><br/>
+<select id="title" name="title" >
+<option value="mr">Mr</option>
+<option value="mrs">Mrs</option>
+<option value="miss">Miss</option>
+</select><br/>
+<label for="gender"> Gender:</label><br/>
+<select id="gender" name="gender">
+<option value="male">Male</option>
+<option value="female">Female</option>
+</select><br/>
+<label for="fname">First Name:</label><br>
+<input type="text" id="fname" name="firstname"><br/>
+<label for="lname">Last Name:</label><br>
+<input type="text" id="lname" name="lastname"><br/>
+<label for="mname">Middle Name:</label><br>
+<input type="text" id="mname" name="middlename"><br/>
+<label for="pstation">Parish Station:</label><br>
+<input type="text" id="pstation" name="parishstation"><br/>
+<label for="prof">Profession:</label><br>
+<input type="text" id="prof" name="profession"><br/>
+<label for="tribe">Tribe:</label><br>
+<input type="text" id="tribe" name="tribe"><br/>
+<label for="bday">Birthday:</label><br>
+<input type="date" id="bday" name="birthday"><br/>
+<p>Marital Status:</p>
+<input type="radio" id="single" name="maritalstatus" value="Single">
+<label for="single">Single</label><br>
+<input type="radio" id="married" name="maritalstatus" value="Married">
+<label for="married">Married</label><br>
+<input type="radio" id="widowed" name="maritalstatus" value="Widowed">
+<label for="widowed">Widowed</label><br><br>
+<label for="sname">Spouse Name:</label><br>
+<input type="text" id="sname" name="spousename"><br>
+<label for="snum">Spouse's Phone Number:</label><br>
+<input type="text" id="snum" name="spousenumber"><br>
+<label for="faminfo">Family Name (Your Father's Name and Signature):</label><br>
+<input type="text" id="faminfo" name="familyinformation"><br>
+<label for="chname">Name Of Your Child(ren), Fill in the box below</label><br/>
+<textarea id="chname" name="childname" rows="10" cols="30" ></textarea><br/>
+<!--there is a problem with the datalist here, it isn't displaying a drop down box of values. 
+and i don't know why actual i think the reason is because  the id is not pre-defined or the browser is not just familiar-->
+<label for="famrole">choose your family role:</label><br>. 
+<input list="familyrole" name="familyrole" id="famrole">
+<datalist id="famrole">
+<option value="Father">
+<option value="Mother">
+<option value="Child">
+<option value="Relative">
+<option value="Non-Relative">
+</datalist>
+</fieldset>
+
+
+<fieldset>
+<legend>Contact Information</legend>
+<label for="resadd"> Resident Address:</label><br/>
+<input type="text" id="resadd" name="residentialaddress"><br/>
+<label for="peradd">Permanent Address:</label><br>
+<input type="text" id="peradd" name="permanentaddress"><br/>
+<label for="count">Country:</label><br>
+<input type="text" id="count" name="country"><br/>
+<label for="state">State:</label><br>
+<input type="text" id="state" name="state"><br/>
+<label for="lga">L.G.A:</label><br>
+<input type="text" id="lga" name="localgovernmentarea"><br/>
+<label for="email">E-mail:</label><br>
+<input type="email" id="email" name="email"><br/>
+<label for="phonenum">Phone Numbers (for SMS):</label><br>
+<input type="tel" id="phonenum" name="phonenumber" value="+234-"><br/>
+<label for="whatsapp">WhatsApp Line:</label><br/>
+<input type="tel" id="whatsapp" name="whatsapp"><br/>
+</fieldset>
+<fieldset>
+<legend>Group/societies Information</legend>
+<label for="groupinfo"> specify your society in the church and your role(e.g Member, President, Choirmaster e.t.c) in the box:</label><br/>
+<textarea id="groupinfo" name="groupinformation" rows="10" cols="30"></textarea>
+
+</fieldset>
+<fieldset>
+<legend>Other Information</legend>
+<label for="yearjoin"> Year You Join The Parish:</label><br/>
+<input type="text" id="yearjoin" name="yearjoined"><br/>
+<p>Membership Classification, Select One:</p>
+<input type="radio" id="fullmem" name="membershipclass" value="Full Member">
+<label for="fullmem">Full Member</label><br>
+<input type="radio" id="visitor" name="membershipclass" value="Visitor">
+<label for="visitor">Visitor</label><br>
+<input type="radio" id="firsttime" name="membershipclass" value="First Timer">
+<label for="firsttime">First Timer</label><br>
+<input type="radio" id="nonattend" name="membershipclass" value="Non Attender">
+<label for="nonattend">Non-Attender</label><br>
+<input type="radio" id="staff" name="membershipclass" value="Staff/Worker(please specify)">
+<label for="staff">Staff/Worker</label><br>
+<label for="cardnum">Parish Membership Card Number:</label><br>
+<input type="text" id="cardnum" name="parishcardnumber"><br/>
+<p>  Select Sacrament Received</p>
+<input type="checkbox" id="bap" name="sacramentreceived" value="Baptized">
+<label for="bap">Baptized</label><br>
+<input type="checkbox" id="com" name="sacramentreceived" value="Communicant">
+<label for="com">Communicant</label><br>
+<input type="checkbox" id="con" name="csacramentreceived" value="Confirmed">
+<label for="con">Confirmed</label><br>
+<input type="checkbox" id="mar" name="sacramentreceived" value="Married">
+<label for="mar">Married</label><br>
+</fieldset>
+<!--  there are still some elements and attribute to be specified like the length of characters and some additional features-->
+
+
+<input type="submit" value="submit">
+<input type="reset" value="reset">
+</form>
+</section>
+<aside>
+</aside>
+<footer>
+</footer>
+</body>
+</html>
